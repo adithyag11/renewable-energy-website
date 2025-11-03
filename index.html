@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>21EEO307 - Clean and Green Energy | Adithya Girish</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      background: #f7f8f3;
+      color: #333;
+    }
+
+    /* Sidebar */
+    nav {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 230px;
+      height: 100vh;
+      background: #556B2F;
+      padding: 30px 20px;
+      color: white;
+    }
+
+    .username {
+      text-align: center;
+      font-size: 1.3em;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #f4f9e9;
+      border-bottom: 2px solid #dce3c6;
+      padding-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    nav h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 1.2em;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #dce3c6;
+      padding-bottom: 8px;
+    }
+
+    nav ul {
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 18px 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      display: block;
+      transition: 0.3s;
+      padding: 10px 12px;
+      border-radius: 8px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #6B8E23;
+    }
+
+    /* Main content */
+    .content {
+      margin-left: 250px;
+      padding: 30px;
+      width: calc(100% - 250px);
+    }
+
+    .main-title {
+      text-align: center;
+      background: #556B2F;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 1.9em;
+      font-weight: bold;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      margin-bottom: 40px;
+      letter-spacing: 0.5px;
+    }
+
+    section {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border-left: 8px solid #556B2F;
+      margin-bottom: 60px;
+    }
+
+    h1, h2, h3 {
+      color: #556B2F;
+      margin-bottom: 15px;
+    }
+
+    h2 { margin-top: 25px; }
+
+    p, ul {
+      line-height: 1.7;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin: 15px 0 25px 30px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      border: 1px solid #ccc;
+      margin: 20px 0;
+      font-family: Consolas, monospace;
+    }
+
+    img.diagram {
+      display: block;
+      margin: 30px auto;
+      max-width: 100%;
+      border: 2px solid #cfd8c1;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      color: #666;
+      padding: 15px;
+      margin-top: 40px;
+      border-top: 2px solid #dcdcdc;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="username">Adithya Girish</div>
+    <h2>Activities</h2>
+    <ul>
+      <li><a href="#activity1" class="active">Activity 1</a></li>
+      <li><a href="#activity2">Activity 2</a></li>
+      <li><a href="#activity3">Activity 3</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+    <div class="main-title">21EEO307 - Clean and Green Energy</div>
+
+    <!-- Activity 1 -->
+    <section id="activity1">
+      <h1>Activity 1: Hybrid Biogas–Wind Energy System for Rural Health Clinic</h1>
+
+      <h2>System Overview</h2>
+      <p>
+        A hybrid renewable energy system combining biogas and wind energy provides a reliable, sustainable power solution for rural health clinics where grid connectivity is limited or absent. This system ensures continuous electricity supply for critical medical equipment, lighting, refrigeration, and HVAC systems. The integration of these energy sources maximizes reliability while minimizing environmental impact and operational costs.
+      </p>
+
+      <h2>Source of Energy</h2>
+      <p><strong>Biogas Source:</strong> Organic waste from agricultural activities, animal manure, food waste, and human waste undergo anaerobic digestion to produce biogas (50–70% methane, 30–50% CO₂). For rural clinics, local livestock and community waste act as feedstock.</p>
+      <p><strong>Wind Source:</strong> Wind energy is captured using small-scale turbines (5–50 kW) suited for rural applications. They operate efficiently at wind speeds as low as 11 km/h.</p>
+
+      <h2>Conversion Process</h2>
+      <h3>Biogas Energy Conversion</h3>
+      <ul>
+        <li><strong>Stage 1 – Chemical → Mechanical Energy:</strong> Biogas is combusted in an internal combustion engine to generate mechanical energy.</li>
+        <li><strong>Stage 2 – Mechanical → Electrical Energy:</strong> The rotating crankshaft drives a generator to produce AC electricity (1 m³ biogas ≈ 2 kWh).</li>
+      </ul>
+
+      <h3>Wind Energy Conversion</h3>
+      <ul>
+        <li><strong>Stage 1 – Kinetic → Rotational Energy:</strong> Wind rotates turbine blades (7–12 RPM).</li>
+        <li><strong>Stage 2 – Speed Amplification:</strong> Gearbox multiplies rotation 100–200× (to 1500–3000 RPM).</li>
+        <li><strong>Stage 3 – Mechanical → Electrical Energy:</strong> Generator converts this motion into AC power via electromagnetic induction.</li>
+      </ul>
+
+      <h2>Block Diagram – System Architecture</h2>
+      <pre>
+┌─────────────────────────────────────────────────────────────────┐
+│                         ENERGY SOURCES                          │
+└─────────────────────────────────────────────────────────────────┘
+         │                                  │
+     ┌───▼─────┐                        ┌───▼─────┐
+     │ BIOGAS  │                        │  WIND   │
+     │ DIGESTER│                        │ TURBINE │
+     └───┬─────┘                        └───┬─────┘
+         │                                  │
+     ┌───▼────────┐                   ┌────▼────────┐
+     │   BIOGAS   │                   │   GEARBOX   │
+     └───┬────────┘                   └────┬────────┘
+         │                                  │
+     ┌───▼────────┐                   ┌────▼────────┐
+     │  GENERATOR │                   │  GENERATOR  │
+     └───┬────────┘                   └────┬────────┘
+         │                                  │
+         │ AC Power                        │ AC Power
+         └─────────────┬────────────────────┘
+                       │
+                 ┌─────▼────────┐
+                 │  RECTIFIER   │
+                 └─────┬────────┘
+                       │
+                ┌──────┴─────────┐
+                │                │
+           ┌────▼──────┐     ┌───▼────────┐
+           │  BATTERY  │◄────►│  INVERTER  │
+           │   BANK    │     │  (DC→AC)   │
+           └───────────┘     └────┬───────┘
+                                │
+                          ┌─────▼────────┐
+                          │ POWER MGMT   │
+                          └─────┬────────┘
+                                │
+          ┌─────────────────────┼─────────────────────┐
+          │                     │                     │
+      ┌───▼─────┐           ┌───▼─────┐           ┌───▼──────┐
+      │ MEDICAL │           │ LIGHTING│           │REFRIGERA-│
+      │EQUIPMNT │           │ & HVAC  │           │  TION    │
+      └─────────┘           └─────────┘           └──────────┘
+      </pre>
+
+      <h2>Key Components</h2>
+      <ul>
+        <li>Biogas Digester – Converts organic waste to biogas fuel</li>
+        <li>Wind Turbine – Captures wind kinetic energy</li>
+        <li>Generators – Convert mechanical to electrical power</li>
+        <li>Rectifier – Converts AC → DC for storage</li>
+        <li>Battery Bank – Stores energy (100–200 kWh)</li>
+        <li>Inverter – Converts DC → AC for use</li>
+        <li>Power Management System – Controls load distribution and source switching</li>
+      </ul>
+
+      <h2>Output Utilization</h2>
+      <p>
+        Generated electricity powers medical devices, refrigeration for vaccines, LED lighting, HVAC systems, communications, and water pumps. Batteries store excess energy for peak demand, ensuring uninterrupted power for critical services.
+      </p>
+
+      <h2>Real-World Application Relevance</h2>
+      <ul>
+        <li><strong>Proven Implementation:</strong> Used in clinics in Jordan, Nigeria, and Pakistan with LCOE = $0.07–0.15/kWh.</li>
+        <li><strong>Complementary Nature:</strong> Wind peaks during the day; biogas provides continuous baseload → 95–98% reliability.</li>
+        <li><strong>Environmental Impact:</strong> Cuts CO₂ emissions by 80–95% compared to diesel generators.</li>
+        <li><strong>Economic Benefits:</strong> Fuel-free operation with 5–8 year payback period.</li>
+        <li><strong>Social Impact:</strong> 24/7 electricity improves healthcare and community welfare.</li>
+      </ul>
+
+      <h2>Conclusion</h2>
+      <p>
+        The hybrid biogas–wind system provides reliable, sustainable electricity for rural healthcare, reducing fossil-fuel dependence and emissions. Its complementary energy sources and intelligent power management make it ideal for remote areas, promoting both environmental and social sustainability.
+      </p>
+
+      <footer>Activity 1 – Hybrid Biogas–Wind Energy System</footer>
+    </section>
+
+    <!-- Activity 2 -->
+    <section id="activity2">
+      <h1>Activity 2: Geothermal Power Plant System</h1>
+      <p style="text-align:center; font-style:italic; color:#6B8E23;">
+        Electricity Generation from Hot Water Wells using Binary Cycle Technology
+      </p>
+
+      <h2>Source of Energy</h2>
+      <p>
+        The primary energy source is hydrothermal reservoirs containing hot water at temperatures between 300–700°F (150–370°C), accessed through production wells drilled up to 2 miles deep into the earth's subsurface. These geothermal reservoirs are heated by the earth's natural geothermal gradient and magma chambers, providing a continuous and renewable heat source. The hot water (geofluid) under high pressure is extracted from these underground reservoirs through production wells and pumped to the surface for energy conversion. This represents a clean, sustainable energy resource that operates independently of weather conditions or time of day, making it a reliable baseload power source.
+      </p>
+
+      <h2>Conversion Process</h2>
+      <p>
+        The binary cycle conversion process operates through multiple integrated stages to efficiently convert thermal energy into electricity:
+      </p>
+
+      <h3>Heat Exchange Stage:</h3>
+      <p>
+        Hot geothermal water from production wells passes through a heat exchanger (vaporizer) where it transfers thermal energy to a secondary working fluid with a much lower boiling point, typically isopentane, isobutane, or other organic fluids. The working fluid vaporizes at lower temperatures than water, making it ideal for moderate-temperature resources typically found in hot water wells.
+      </p>
+
+      <h3>Power Generation Stage:</h3>
+      <p>
+        The vaporized working fluid drives a turbine connected to an electrical generator, converting mechanical energy into electricity. After passing through the turbine, the working fluid moves through a regenerator (preheater) to improve overall thermal efficiency of the system.
+      </p>
+
+      <h3>Condensation and Reinjection:</h3>
+      <p>
+        The working fluid is condensed using air-cooled or water-cooled condensers and pumped back to high pressure to repeat the cycle. Meanwhile, the cooled geothermal water is reinjected back into the underground reservoir through injection wells, maintaining reservoir pressure and creating a sustainable closed-loop system. This closed-loop design prevents CO₂ emissions as the geofluid never contacts the atmosphere.
+      </p>
+
+      <h2>Output Utilization</h2>
+      <p>
+        Binary cycle geothermal plants typically achieve net electrical generation ranging from 10–20 MW per facility, with thermal efficiencies of 7–12% for low-temperature resources and up to 20% for higher-temperature resources. These plants operate continuously with capacity factors of 80–96%, meaning they generate power 7,000+ hours annually, far exceeding solar or wind energy systems. The electricity generated is transmitted through power lines to utility grids, providing baseload power that operates 24/7 regardless of weather conditions.
+      </p>
+
+      <h3>Key Output Applications:</h3>
+      <ul>
+        <li>Utility-scale electricity generation for residential and commercial consumers</li>
+        <li>Industrial process heating applications</li>
+        <li>District heating and cooling systems</li>
+        <li>Greenhouse agriculture operations</li>
+      </ul>
+
+      <p>
+        Binary plants consume significantly less water (0.24–4.21 gallons per kWh) compared to conventional thermoelectric plants (15 gallons per kWh).
+      </p>
+
+      <h2>Real-World Application Relevance</h2>
+      <p>
+        Binary cycle technology represents the most common and fastest-growing geothermal power generation method globally, accounting for the vast majority of recent geothermal development in the United States and worldwide. Nearly 90% of geothermal capacity built since 2000 uses binary cycle technology due to its flexibility in working with lower-temperature reservoirs.
+      </p>
+
+      <h3>Major Operational Examples:</h3>
+      <ul>
+        <li><strong>Salton Sea Geothermal Area (California):</strong> Operates 345 MW across ten plants since 1982, now pioneering lithium extraction from geothermal brine alongside electricity generation.</li>
+        <li><strong>Tiwi Geothermal Complex (Philippines):</strong> Commissioned in 1979, generates 289 MW using binary cycle units to extract additional energy from residual hot brine.</li>
+        <li><strong>Hellisheidi Power Station (Iceland):</strong> Produces 303 MW of electrical power plus 400 MW thermal energy while integrating carbon capture technology, making it a model for negative-emissions power generation.</li>
+      </ul>
+
+      <h3>Why Binary Cycle Technology Matters:</h3>
+      <ul>
+        <li>Enables power generation from moderate-temperature resources (below 360°F) that cannot support flash steam technology</li>
+        <li>Produces virtually zero greenhouse gas emissions and no air pollutants</li>
+        <li>Minimal environmental impact compared to fossil fuel generation</li>
+        <li>Provides energy security and creates local jobs</li>
+        <li>Enables rural electrification in geologically suitable regions worldwide</li>
+      </ul>
+
+      <h2>Block Diagram - Geothermal Binary Cycle Power Plant</h2>
+      <pre>
+┌─────────────────────────────────────────────────────────────────┐
+│               GEOTHERMAL BINARY CYCLE POWER PLANT              │
+└─────────────────────────────────────────────────────────────────┘
+
+   Underground Reservoir               Production System
+   ┌──────────────┐                  ┌──────────────┐
+   │              │                  │  Production  │
+   │  Hot Water   │──────────────>   │    Wells     │
+   │  Reservoir   │  (300-700°F)     │  (up to 2    │
+   │ (Geothermal  │                  │   miles      │
+   │   Source)    │                  │   deep)      │
+   └──────────────┘                  └──────┬───────┘
+          ↑                                   │
+          │                                   │ Hot Geofluid
+          │ Reinjection                        ↓
+          │                           ┌──────────────┐
+   ┌──────┴───────┐                   │  Production  │
+   │  Injection   │                   │    Pump      │
+   │    Wells     │                   └──────┬───────┘
+   └──────↑───────┘                          │
+          │                                   │
+          │ Cooled Water                      ↓
+                                            ┌──────────────────┐
+                                            │   Heat Exchanger │
+   ┌──────┴───────┐                          │   (Vaporizer)    │
+   │  Injection   │<─────────────────────────┤  Geothermal brine│
+   │   Pump       │  Cooled Brine             │  heats working   │
+   └──────────────┘                          │     fluid        │
+                                            └──────┬───────────┘
+                                                   │
+                                 Working Fluid     │ Vaporized
+                                 Cycle (Closed Loop) │ Working Fluid
+                                                   ↓
+                                            ┌──────────────┐
+                                            │   Turbine    │
+                                            │  (Mechanical │
+                                            │   Energy)    │
+                                            └──────┬───────┘
+                                                   │
+                                                   ↓
+                                            ┌──────────────┐
+                                            │  Generator   │
+                                            │ (Electrical  │────> ELECTRICITY
+                                            │   Energy)    │      TO GRID
+                                            └──────────────┘      (10-20 MW)
+                                                   │
+                                                   │ Vapor
+                                                   ↓
+                                            ┌──────────────┐
+                                            │ Regenerator  │
+                                            │ (Preheater)  │
+                                            └──────┬───────┘
+                                                   │
+                                                   ↓
+                                            ┌──────────────┐
+                                            │  Condenser   │
+                                            │  (Air/Water  │
+                                            │   Cooled)    │
+                                            └──────┬───────┘
+                                                   │
+                                                   │ Condensed
+                                                   │ Liquid
+                                                   ↓
+                                            ┌──────────────┐
+                                            │ Working Fluid│
+                                            │    Pump      │
+                                            └──────┬───────┘
+                                                   │
+                                                   └────> (Back to Heat Exchanger)
+      </pre>
+
+      <h2>Key Components</h2>
+      <ul>
+        <li>Production Wells – Extract hot water (300–700°F) from reservoir</li>
+        <li>Heat Exchanger – Transfers heat to working fluid (isopentane/isobutane)</li>
+        <li>Turbine-Generator – Converts thermal → mechanical → electrical energy</li>
+        <li>Regenerator – Recovers waste heat to improve efficiency</li>
+        <li>Condenser – Cools working fluid for recirculation</li>
+        <li>Injection Wells – Returns cooled water to maintain reservoir pressure</li>
+      </ul>
+
+      <h2>Performance Characteristics</h2>
+      <ul>
+        <li>Thermal Efficiency: 7–20% (temperature dependent)</li>
+        <li>Capacity Factor: 80–96% (continuous operation)</li>
+        <li>Power Output: 10–20 MW per plant</li>
+        <li>Emissions: Near-zero (closed-loop system)</li>
+        <li>Water Consumption: 0.24–4.21 gal/kWh</li>
+        <li>Operating Hours: 7,000+ hours annually</li>
+      </ul>
+
+      <p>
+        This binary cycle design maximizes efficiency for moderate-temperature hot water wells while maintaining environmental sustainability through closed-loop operation and reservoir reinjection. The system operates as a completely sealed unit where the working fluid never mixes with the geothermal water, ensuring minimal environmental impact and consistent long-term performance.
+      </p>
+
+      <footer>Activity 2 – Geothermal Energy Conversion</footer>
+    </section>
+
+    <!-- Activity 3 -->
+    <section id="activity3">
+      <h1>Activity 3: Tidal Power Plant for Coastal Village</h1>
+
+      <h2>Introduction</h2>
+      <p>
+        A tidal power plant harnesses the natural rise and fall of ocean tides to generate clean, renewable electricity, making it particularly suitable for coastal villages with significant tidal ranges. This renewable energy system offers predictable and reliable power generation based on lunar cycles, providing sustainable energy for small-scale coastal communities.
+      </p>
+
+      <h2>Energy Source</h2>
+      <p>
+        The primary energy source is tidal potential and kinetic energy created by gravitational forces of the moon and sun acting on ocean waters. Coastal areas with tidal ranges of 5–13 meters are ideal for tidal energy generation. The ocean tides occur twice daily (every 12 hours 25 minutes), providing predictable energy cycles that can be forecasted years in advance.
+      </p>
+
+      <h2>Main Components</h2>
+      <ul>
+        <li><b>Barrage/Dam:</b> A low-head dam structure built across a bay or river mouth to create a tidal basin.</li>
+        <li><b>Tidal Basin:</b> An enclosed reservoir that fills during high tide and empties during low tide, storing potential energy.</li>
+        <li><b>Sluice Gates:</b> Control water flow between the sea and basin.</li>
+        <li><b>Bulb/Kaplan Turbines:</b> Operate underwater with submerged generator units optimized for tidal flow.</li>
+        <li><b>Power House:</b> Contains turbines, generators, and auxiliary equipment.</li>
+        <li><b>Electrical System:</b> Converts mechanical to electrical energy, transmitting it to the power grid.</li>
+      </ul>
+
+      <h2>Conversion Process</h2>
+      <ol>
+        <li>Tide initiation: Gravitational pull creates tidal movements.</li>
+        <li>Basin filling: During high tide, sluice gates open, filling the basin.</li>
+        <li>Water retention: Gates close at peak tide, trapping water.</li>
+        <li>Power generation: As tide falls, water released drives turbines.</li>
+        <li>Energy conversion: Turbines activate generators to produce electricity.</li>
+        <li>Bi-directional operation: Reversible turbines generate power during both tide cycles.</li>
+      </ol>
+
+      <h2>Output Utilization</h2>
+      <ul>
+        <li>Village electrification (homes, schools, health clinics)</li>
+        <li>Commercial applications (cold storage, water purification)</li>
+        <li>Grid integration and hybrid solar systems</li>
+      </ul>
+
+      <h2>Real-World Application Relevance</h2>
+      <p><b>Small-Scale Viability:</b> Ideal for 1,000–5,000 population coastal communities.</p>
+      <p><b>Proven Examples:</b> Sihwa Lake (South Korea, 254 MW), British Columbia pilot plants.</p>
+      <p><b>Economic Benefits:</b> Reduced diesel dependency, predictable costs, fast payback.</p>
+      <p><b>Environmental Advantages:</b> Zero emissions, improved water flow, marine habitat support.</p>
+      <p><b>Predictability:</b> Tidal cycles allow power forecasting decades in advance.</p>
+
+      <h2>Block Diagram</h2>
+      <img src="activity3block diagram.png" alt="Tidal Power Plant Block Diagram" class="diagram" />
+
+      <h2>Conclusion</h2>
+      <p>The tidal power plant represents a sustainable, predictable, and environmentally friendly solution for coastal village electrification. With proper site selection and design, it provides energy independence, reduces emissions, and supports economic growth for remote coastal regions.</p>
+
+      <footer>Activity 3 – Tidal Energy System</footer>
+    </section>
+  </div>
+</body>
+</html>
